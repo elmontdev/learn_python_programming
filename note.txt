@@ -1,0 +1,2 @@
+backend + frontend(html,css,javascript)
+full stack developer
