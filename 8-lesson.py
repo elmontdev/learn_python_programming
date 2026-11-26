@@ -262,3 +262,14 @@
 
 # print("\nAll of these animals have  long tails")
 # --------------------------
+
+# set
+my_sets = {1, 4}
+
+# dict
+students = {
+    "name": "Aung Aung",
+    "age": 23
+}
+print(students["name"])
+print(students["age"])
